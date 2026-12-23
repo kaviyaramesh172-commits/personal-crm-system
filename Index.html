@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal CRM System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Personal CRM System</h1>
+  <p>Manage Your Contacts Easily</p>
+</header>
+
+<main>
+
+<section>
+  <h2>Add New Contact</h2>
+
+  <input type="text" id="name"
+    placeholder="Enter Name">
+
+  <input type="tel" id="phone"
+    placeholder="Enter Phone Number">
+
+  <input type="email" id="email"
+    placeholder="Enter Email Address">
+
+  <input type="text" id="company"
+    placeholder="Enter Company Name">
+
+  <select id="category">
+    <option value="Personal">Personal</option>
+    <option value="Business">Business</option>
+    <option value="Client">Client</option>
+    <option value="Other">Other</option>
+  </select>
+
+  <textarea id="notes"
+    placeholder="Contact Notes"></textarea>
+
+  <button id="saveBtn" onclick="saveContact()">
+    Add Contact
+  </button>
+</section>
+
+<section>
+  <h2>My Contacts</h2>
+
+  <input type="text" id="search"
+    placeholder="Search contacts..."
+    oninput="displayContacts()">
+
+  <select id="filter" onchange="displayContacts()">
+    <option value="All">All Categories</option>
+    <option value="Personal">Personal</option>
+    <option value="Business">Business</option>
+    <option value="Client">Client</option>
+    <option value="Other">Other</option>
+  </select>
+
+  <div id="contacts"></div>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
